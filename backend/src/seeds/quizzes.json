@@ -1,0 +1,667 @@
+[
+  {
+    "id": "quiz-phishing",
+    "moduleId": "phishing",
+    "title": "Phishing & Email Security Quiz",
+    "description": "Five questions on spotting and reporting deceptive emails, links and messages.",
+    "timeLimitSeconds": 480,
+    "questionCount": 5,
+    "passingScorePercentage": 70,
+    "questions": [
+      {
+        "id": "phish-q1",
+        "difficulty": "easy",
+        "tags": ["email", "credentials"],
+        "prompt": "You receive an email from \"IT Support\" claiming your mailbox will be disabled unless you click a link and verify your password within 24 hours. The sender address is it-support@company-secure-login.com. What is the safest response?",
+        "options": [
+          { "id": "a", "text": "Reply to the email and ask whether the request is genuine" },
+          { "id": "b", "text": "Click the link but only look at the page without typing anything" },
+          { "id": "c", "text": "Do not click. Report the message to IT or your security team" },
+          { "id": "d", "text": "Forward it to colleagues so they are aware of the deadline" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "The message combines a credential request, artificial urgency and a sender domain that is not your organisation's domain. Report it through the approved channel and never follow its links."
+      },
+      {
+        "id": "phish-q2",
+        "difficulty": "easy",
+        "tags": ["email", "sender"],
+        "prompt": "Which observation is usually the strongest indicator that an email is phishing?",
+        "options": [
+          { "id": "a", "text": "The company logo is slightly different from the official one" },
+          { "id": "b", "text": "The sender's domain does not match the organisation it claims to represent" },
+          { "id": "c", "text": "The email starts with a generic greeting such as \"Dear Customer\"" },
+          { "id": "d", "text": "The email arrived outside normal business hours" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Display names and logos are easy to copy. Checking the actual domain in the sender address is a more reliable signal. Generic greetings and unusual timing can be suspicious but also occur in legitimate mail."
+      },
+      {
+        "id": "phish-q3",
+        "difficulty": "medium",
+        "tags": ["spear-phishing"],
+        "prompt": "What distinguishes spear phishing from ordinary phishing?",
+        "options": [
+          { "id": "a", "text": "It is sent to thousands of recipients at random" },
+          { "id": "b", "text": "It always uses a phone call instead of email" },
+          { "id": "c", "text": "It is tailored to a specific person or organisation using researched details" },
+          { "id": "d", "text": "It only targets company executives" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Spear phishing is targeted. Attackers research the victim's role, colleagues and projects so the message looks credible. Executives are common targets, but anyone can be spear phished."
+      },
+      {
+        "id": "phish-q4",
+        "difficulty": "easy",
+        "tags": ["links"],
+        "prompt": "You hover over a \"Reset your password\" button and the real destination shown by the browser is http://microsoft-account-verify.ru/login. What should you do?",
+        "options": [
+          { "id": "a", "text": "Click it, because the page might still be safe" },
+          { "id": "b", "text": "Report the message as phishing and do not visit the link" },
+          { "id": "c", "text": "Copy the link and open it in a private browsing window" },
+          { "id": "d", "text": "Reply \"unsubscribe\" to stop future messages" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The domain is unrelated to Microsoft and uses unencrypted HTTP. Private browsing does not make a dangerous link safe. Report it without clicking."
+      },
+      {
+        "id": "phish-q5",
+        "difficulty": "easy",
+        "tags": ["credentials"],
+        "prompt": "Under what circumstances will a legitimate organisation ask you to send your password by email?",
+        "options": [
+          { "id": "a", "text": "Only when the request is urgent" },
+          { "id": "b", "text": "Only if they include a secure form in the email" },
+          { "id": "c", "text": "Never" },
+          { "id": "d", "text": "Only when the message comes from the HR department" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "Legitimate organisations do not ask for passwords by email, even during urgent incidents. Any such request should be treated as phishing and reported."
+      },
+      {
+        "id": "phish-q6",
+        "difficulty": "easy",
+        "tags": ["smishing"],
+        "prompt": "What is smishing?",
+        "options": [
+          { "id": "a", "text": "Phishing conducted through SMS or text messages" },
+          { "id": "b", "text": "Phishing that only appears in social media advertisements" },
+          { "id": "c", "text": "Malware that infects a smartphone through Bluetooth" },
+          { "id": "d", "text": "A fake QR code placed on a poster" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Smishing is phishing delivered by text message. Attackers often impersonate delivery companies, banks or government services and include a link or phone number."
+      }
+    ]
+  },
+  {
+    "id": "quiz-password-security",
+    "moduleId": "password-security",
+    "title": "Password Security Quiz",
+    "description": "Five questions on passphrases, password reuse and safe password management.",
+    "timeLimitSeconds": 420,
+    "questionCount": 5,
+    "passingScorePercentage": 70,
+    "questions": [
+      {
+        "id": "password-q1",
+        "difficulty": "easy",
+        "tags": ["passwords"],
+        "prompt": "Which approach gives the strongest protection across many online accounts?",
+        "options": [
+          { "id": "a", "text": "Use one complex password everywhere and change it slightly when required" },
+          { "id": "b", "text": "Use a unique, long passphrase for each account, stored in a reputable password manager" },
+          { "id": "c", "text": "Use your pet's name followed by your birth year" },
+          { "id": "d", "text": "Rotate every password every 30 days using a predictable pattern" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Unique long secrets prevent one breach from unlocking other accounts, and a password manager makes unique passwords practical. Predictable patterns and reuse create weaknesses."
+      },
+      {
+        "id": "password-q2",
+        "difficulty": "easy",
+        "tags": ["reuse"],
+        "prompt": "Why is reusing the same password across accounts dangerous?",
+        "options": [
+          { "id": "a", "text": "It makes passwords harder to remember" },
+          { "id": "b", "text": "A breach at one site allows attackers to try the same credentials on other accounts" },
+          { "id": "c", "text": "It slows down your computer" },
+          { "id": "d", "text": "It is illegal in most countries" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Credential stuffing uses leaked username and password pairs from one breach against many other services. Unique passwords contain the damage to a single account."
+      },
+      {
+        "id": "password-q3",
+        "difficulty": "medium",
+        "tags": ["passphrases"],
+        "prompt": "Which password is most resistant to guessing attacks?",
+        "options": [
+          { "id": "a", "text": "Summer2024!" },
+          { "id": "b", "text": "P@ssw0rd123" },
+          { "id": "c", "text": "correct-horse-battery-staple-42" },
+          { "id": "d", "text": "Gokul@2005" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "A long passphrase made of several unrelated words plus a number has far more unpredictability than short passwords using common substitutions. Length matters, but so does avoiding well-known patterns."
+      },
+      {
+        "id": "password-q4",
+        "difficulty": "medium",
+        "tags": ["password-manager"],
+        "prompt": "How should you protect the master password of a password manager?",
+        "options": [
+          { "id": "a", "text": "Share it with your IT department in case you forget it" },
+          { "id": "b", "text": "Use a long, unique passphrase that is never reused, and enable MFA on the vault" },
+          { "id": "c", "text": "Reuse your email password so it is easier to remember" },
+          { "id": "d", "text": "Write it on a sticky note attached to your monitor" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The master password protects every other credential, so it must be long, unique and backed by MFA. Support staff should never need it."
+      },
+      {
+        "id": "password-q5",
+        "difficulty": "medium",
+        "tags": ["mfa", "reuse"],
+        "prompt": "You have MFA enabled on an account. Does that make it safe to reuse the account's password elsewhere?",
+        "options": [
+          { "id": "a", "text": "Yes, MFA blocks every type of account takeover" },
+          { "id": "b", "text": "No, MFA reduces risk but does not remove it, and a reused password still spreads the impact of a breach" },
+          { "id": "c", "text": "Only for social media accounts" },
+          { "id": "d", "text": "Yes, as long as the password is long" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "MFA is valuable, but attackers can still phish sessions or target weaker recovery paths. Reuse remains risky and should be avoided regardless of MFA."
+      },
+      {
+        "id": "password-q6",
+        "difficulty": "easy",
+        "tags": ["storage"],
+        "prompt": "Where should you store a list of account passwords?",
+        "options": [
+          { "id": "a", "text": "In a spreadsheet named \"accounts\"" },
+          { "id": "b", "text": "In an email draft to yourself" },
+          { "id": "c", "text": "In a reputable password manager" },
+          { "id": "d", "text": "In a paper notebook carried in your bag" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "A password manager encrypts the vault and helps generate unique passwords. Spreadsheets, drafts and notebooks are easily exposed, copied or lost."
+      }
+    ]
+  },
+  {
+    "id": "quiz-malware",
+    "moduleId": "malware",
+    "title": "Malware & Threats Quiz",
+    "description": "Five questions on malware families, infection routes and protective habits.",
+    "timeLimitSeconds": 420,
+    "questionCount": 5,
+    "passingScorePercentage": 70,
+    "questions": [
+      {
+        "id": "malware-q1",
+        "difficulty": "easy",
+        "tags": ["malware"],
+        "prompt": "What is malware?",
+        "options": [
+          { "id": "a", "text": "Any software that makes a computer run slowly" },
+          { "id": "b", "text": "Software designed to harm, disrupt or gain unauthorised access to a system" },
+          { "id": "c", "text": "Only viruses that spread through email attachments" },
+          { "id": "d", "text": "A hardware failure inside a computer" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Malware is an umbrella term for malicious software, including viruses, worms, trojans, spyware and ransomware. Slow performance can be a symptom, but it is not the definition."
+      },
+      {
+        "id": "malware-q2",
+        "difficulty": "easy",
+        "tags": ["trojan"],
+        "prompt": "What is a trojan?",
+        "options": [
+          { "id": "a", "text": "A worm that copies itself across networks" },
+          { "id": "b", "text": "Malware disguised as legitimate or desirable software" },
+          { "id": "c", "text": "A tool that encrypts files for ransom" },
+          { "id": "d", "text": "A network scanner used by administrators" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Trojans trick users into installing them by appearing useful, such as a fake game, update or productivity tool. Once installed, they can download further malware or steal data."
+      },
+      {
+        "id": "malware-q3",
+        "difficulty": "medium",
+        "tags": ["downloads", "piracy"],
+        "prompt": "Why is pirated or \"cracked\" software especially risky?",
+        "options": [
+          { "id": "a", "text": "It often comes from untrusted sources, may include malware and does not receive trustworthy updates" },
+          { "id": "b", "text": "It is always safe if antivirus is installed" },
+          { "id": "c", "text": "It is only a legal problem, not a security problem" },
+          { "id": "d", "text": "It always runs faster than licensed software" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Cracked installers are a classic malware delivery method. They bypass official distribution and update channels, so malicious modifications can remain undetected."
+      },
+      {
+        "id": "malware-q4",
+        "difficulty": "medium",
+        "tags": ["worm"],
+        "prompt": "Which statement best describes a worm?",
+        "options": [
+          { "id": "a", "text": "It requires the user to open an attachment every time it spreads" },
+          { "id": "b", "text": "It can spread automatically across networks without user interaction" },
+          { "id": "c", "text": "It only affects mobile phones" },
+          { "id": "d", "text": "It hides only inside a computer's BIOS" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Worms self-propagate, often by exploiting network services or unpatched systems. This is why isolation and patching are important during an outbreak."
+      },
+      {
+        "id": "malware-q5",
+        "difficulty": "easy",
+        "tags": ["email", "attachments"],
+        "prompt": "An unexpected email from an unknown sender includes an attachment named invoice_2026.exe. What should you do?",
+        "options": [
+          { "id": "a", "text": "Open it to see whether the invoice is real" },
+          { "id": "b", "text": "Rename it to .txt and then open it" },
+          { "id": "c", "text": "Do not open it; report it as suspicious and delete it" },
+          { "id": "d", "text": "Forward it to a colleague so they can test it" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "An executable attached to an unexpected invoice is highly suspicious. Renaming the file does not make it safe. Report it and let the security team handle it."
+      },
+      {
+        "id": "malware-q6",
+        "difficulty": "easy",
+        "tags": ["spyware"],
+        "prompt": "What does spyware typically do?",
+        "options": [
+          { "id": "a", "text": "Only displays unwanted advertisements" },
+          { "id": "b", "text": "Secretly collects information such as keystrokes, credentials or browsing activity" },
+          { "id": "c", "text": "Encrypts files and demands a payment" },
+          { "id": "d", "text": "Improves system performance" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Spyware is designed to monitor and exfiltrate information without the user's knowledge. It can capture keystrokes, screenshots, credentials and browsing habits."
+      }
+    ]
+  },
+  {
+    "id": "quiz-ransomware",
+    "moduleId": "ransomware",
+    "title": "Ransomware Resilience Quiz",
+    "description": "Five questions on ransomware tactics, backups and incident response.",
+    "timeLimitSeconds": 480,
+    "questionCount": 5,
+    "passingScorePercentage": 70,
+    "questions": [
+      {
+        "id": "ransomware-q1",
+        "difficulty": "easy",
+        "tags": ["ransomware"],
+        "prompt": "What does ransomware do?",
+        "options": [
+          { "id": "a", "text": "Steals Wi-Fi bandwidth from nearby devices" },
+          { "id": "b", "text": "Encrypts or locks access to data and demands payment for restoration" },
+          { "id": "c", "text": "Deletes only browser history" },
+          { "id": "d", "text": "Replaces website advertisements" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Ransomware denies access to systems or data, usually through encryption, and demands payment. Modern variants also steal data and threaten to leak it."
+      },
+      {
+        "id": "ransomware-q2",
+        "difficulty": "medium",
+        "tags": ["backups"],
+        "prompt": "Which combination gives the strongest protection for recovering from ransomware?",
+        "options": [
+          { "id": "a", "text": "A daily backup stored on the same drive as the original data" },
+          { "id": "b", "text": "Tested offline or immutable backups, plus patching and MFA on remote access" },
+          { "id": "c", "text": "Antivirus software alone" },
+          { "id": "d", "text": "Paying the ransom quickly" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Backups must survive the attack, so they should be offline or immutable, and restores must be tested. Patching and MFA reduce the chance of initial access."
+      },
+      {
+        "id": "ransomware-q3",
+        "difficulty": "easy",
+        "tags": ["incident-response"],
+        "prompt": "You notice files rapidly being renamed with a strange extension and a ransom note appears. What should you do first?",
+        "options": [
+          { "id": "a", "text": "Pay the ransom immediately" },
+          { "id": "b", "text": "Disconnect or isolate the device from the network and report it to IT or security" },
+          { "id": "c", "text": "Restart the computer repeatedly" },
+          { "id": "d", "text": "Delete the ransom note and continue working" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Isolation limits lateral spread to shared drives and other systems. Then notify the incident response team so they can preserve evidence and begin recovery."
+      },
+      {
+        "id": "ransomware-q4",
+        "difficulty": "medium",
+        "tags": ["response"],
+        "prompt": "What is true about paying a ransomware ransom?",
+        "options": [
+          { "id": "a", "text": "It guarantees full recovery of all files" },
+          { "id": "b", "text": "It funds criminal activity and does not guarantee recovery, so it is discouraged" },
+          { "id": "c", "text": "It automatically removes the malware" },
+          { "id": "d", "text": "It is required by law in every country" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Paying encourages further attacks and may still leave data unrecovered or leaked. Organisations should rely on tested backups and incident response instead."
+      },
+      {
+        "id": "ransomware-q5",
+        "difficulty": "medium",
+        "tags": ["entry-points"],
+        "prompt": "Which is a common initial access route for ransomware?",
+        "options": [
+          { "id": "a", "text": "A phishing email with a malicious attachment or link" },
+          { "id": "b", "text": "An overheating CPU" },
+          { "id": "c", "text": "A monitor with a weak power supply" },
+          { "id": "d", "text": "Visiting any website that uses HTTPS" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Phishing is a major entry point, along with exposed remote desktop services and unpatched internet-facing systems. Users and administrators both play a role in prevention."
+      },
+      {
+        "id": "ransomware-q6",
+        "difficulty": "medium",
+        "tags": ["raas"],
+        "prompt": "What is Ransomware-as-a-Service (RaaS)?",
+        "options": [
+          { "id": "a", "text": "A free antivirus service" },
+          { "id": "b", "text": "A criminal business model in which ransomware developers rent tools to affiliates" },
+          { "id": "c", "text": "A cloud backup product for enterprises" },
+          { "id": "d", "text": "A government incident response team" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "RaaS lowers the technical barrier to launching ransomware attacks. Developers maintain the malware and infrastructure while affiliates break in and share the proceeds."
+      }
+    ]
+  },
+  {
+    "id": "quiz-safe-browsing",
+    "moduleId": "safe-browsing",
+    "title": "Safe Browsing & Web Security Quiz",
+    "description": "Five questions on HTTPS, browser warnings, lookalike sites and public Wi-Fi.",
+    "timeLimitSeconds": 420,
+    "questionCount": 5,
+    "passingScorePercentage": 70,
+    "questions": [
+      {
+        "id": "browsing-q1",
+        "difficulty": "easy",
+        "tags": ["https"],
+        "prompt": "What does the padlock and HTTPS in the address bar actually tell you?",
+        "options": [
+          { "id": "a", "text": "The website is definitely legitimate and safe" },
+          { "id": "b", "text": "Traffic to the site is encrypted, but the site itself can still be malicious" },
+          { "id": "c", "text": "The site has passed a security audit" },
+          { "id": "d", "text": "The site cannot contain malware" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "HTTPS protects data in transit from eavesdropping. Attackers can also obtain certificates for phishing domains, so encryption alone does not prove trustworthiness."
+      },
+      {
+        "id": "browsing-q2",
+        "difficulty": "easy",
+        "tags": ["certificates"],
+        "prompt": "Your browser shows \"Your connection is not private\" while you are trying to reach your bank. What should you do?",
+        "options": [
+          { "id": "a", "text": "Click \"Advanced\" and continue to the site" },
+          { "id": "b", "text": "Enter your credentials quickly before the page expires" },
+          { "id": "c", "text": "Stop and do not bypass the warning; verify the address and use the bank's official app or site" },
+          { "id": "d", "text": "Disable your antivirus and try again" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "A certificate warning can indicate interception, an expired certificate or a lookalike site. Never bypass it on a login page; reach the bank through a known-good channel."
+      },
+      {
+        "id": "browsing-q3",
+        "difficulty": "medium",
+        "tags": ["lookalike-domains"],
+        "prompt": "What is typosquatting?",
+        "options": [
+          { "id": "a", "text": "Registering lookalike or misspelled domains to trick users" },
+          { "id": "b", "text": "Typing a password too quickly" },
+          { "id": "c", "text": "Using a VPN to change your location" },
+          { "id": "d", "text": "Allowing a domain registration to expire" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Attackers register domains such as paypa1.com or micros0ft.com to catch typing mistakes and deceive users. Always check the domain carefully."
+      },
+      {
+        "id": "browsing-q4",
+        "difficulty": "medium",
+        "tags": ["public-wifi"],
+        "prompt": "What is the safest approach when using public Wi-Fi in a cafe?",
+        "options": [
+          { "id": "a", "text": "Log in to online banking immediately to save time" },
+          { "id": "b", "text": "Avoid sensitive logins or use a trusted VPN, and prefer your mobile hotspot for private work" },
+          { "id": "c", "text": "Disable your firewall for better speed" },
+          { "id": "d", "text": "Share the Wi-Fi password with everyone nearby" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Public networks may be monitored or impersonated. A trusted VPN protects traffic, while a mobile hotspot gives you a connection you control."
+      },
+      {
+        "id": "browsing-q5",
+        "difficulty": "easy",
+        "tags": ["pop-ups"],
+        "prompt": "A pop-up claims \"Your PC is infected! Call this number immediately for support.\" What should you do?",
+        "options": [
+          { "id": "a", "text": "Call the number to speak with a technician" },
+          { "id": "b", "text": "Download the cleaner offered by the pop-up" },
+          { "id": "c", "text": "Close the tab, do not call or download anything, and run a trusted security scan if concerned" },
+          { "id": "d", "text": "Give the caller remote access to your computer" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "This is a tech-support scam. The pop-up is designed to create panic. Close it, avoid the contact details it provides, and use your own trusted security tools."
+      },
+      {
+        "id": "browsing-q6",
+        "difficulty": "easy",
+        "tags": ["browser-hygiene"],
+        "prompt": "Which habit improves browser security?",
+        "options": [
+          { "id": "a", "text": "Install every extension that looks useful" },
+          { "id": "b", "text": "Keep the browser updated, remove unused extensions and download software only from official sources" },
+          { "id": "c", "text": "Disable automatic security updates" },
+          { "id": "d", "text": "Use the same password for every site to simplify logins" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Updates close known vulnerabilities, and a smaller extension set reduces the attack surface. Official sources help you avoid bundled malware."
+      }
+    ]
+  },
+  {
+    "id": "quiz-two-factor-authentication",
+    "moduleId": "two-factor-authentication",
+    "title": "Two-Factor Authentication Quiz",
+    "description": "Five questions on authentication factors, phishing-resistant MFA and code safety.",
+    "timeLimitSeconds": 360,
+    "questionCount": 5,
+    "passingScorePercentage": 70,
+    "questions": [
+      {
+        "id": "mfa-q1",
+        "difficulty": "easy",
+        "tags": ["mfa"],
+        "prompt": "What is two-factor authentication (2FA)?",
+        "options": [
+          { "id": "a", "text": "Using two different passwords for the same account" },
+          { "id": "b", "text": "A second, independent verification factor in addition to a password" },
+          { "id": "c", "text": "Having two email accounts" },
+          { "id": "d", "text": "Changing your password twice a year" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "2FA combines factors from different categories, such as something you know (password) and something you have (security key or authenticator app), making stolen passwords less useful."
+      },
+      {
+        "id": "mfa-q2",
+        "difficulty": "medium",
+        "tags": ["security-keys"],
+        "prompt": "Which second factor is the most resistant to phishing?",
+        "options": [
+          { "id": "a", "text": "SMS one-time codes" },
+          { "id": "b", "text": "Email one-time codes" },
+          { "id": "c", "text": "A FIDO2 security key or passkey bound to the legitimate site" },
+          { "id": "d", "text": "Security questions" }
+        ],
+        "correctOptionId": "c",
+        "explanation": "FIDO2 keys and passkeys use origin-bound cryptography, so they will not authenticate to a lookalike phishing site. Codes typed into a fake page can be captured and relayed."
+      },
+      {
+        "id": "mfa-q3",
+        "difficulty": "medium",
+        "tags": ["sms"],
+        "prompt": "What is a well-known weakness of SMS-based one-time codes?",
+        "options": [
+          { "id": "a", "text": "They cannot be used on mobile phones" },
+          { "id": "b", "text": "They can be intercepted or defeated through SIM swapping" },
+          { "id": "c", "text": "They never expire" },
+          { "id": "d", "text": "They require a wired internet connection" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "SMS codes are better than no second factor, but phone numbers can be hijacked. Authenticator apps and security keys avoid this weakness."
+      },
+      {
+        "id": "mfa-q4",
+        "difficulty": "easy",
+        "tags": ["code-sharing"],
+        "prompt": "Someone contacts you, claims to be from IT, and asks for the 6-digit code that just arrived on your phone. What should you do?",
+        "options": [
+          { "id": "a", "text": "Share it because they claim to be IT" },
+          { "id": "b", "text": "Never share it; one-time codes grant account access and legitimate staff do not ask for them" },
+          { "id": "c", "text": "Share it, but only after working hours" },
+          { "id": "d", "text": "Read it aloud but refuse to type it for them" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "The code is the key to your account at that moment. Sharing it enables account takeover. Report the request to the real IT or security team."
+      },
+      {
+        "id": "mfa-q5",
+        "difficulty": "medium",
+        "tags": ["mfa-fatigue"],
+        "prompt": "You receive repeated unexpected MFA push notifications asking you to approve a sign-in. What is the correct response?",
+        "options": [
+          { "id": "a", "text": "Approve one so the notifications stop" },
+          { "id": "b", "text": "Deny the requests, report them, and change your password while securing the account" },
+          { "id": "c", "text": "Turn off MFA to prevent the prompts" },
+          { "id": "d", "text": "Send your password to the person requesting access" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "This is MFA fatigue or push bombing. Approving hands the attacker access. Deny, report the activity and secure the account, keeping MFA enabled."
+      },
+      {
+        "id": "mfa-q6",
+        "difficulty": "easy",
+        "tags": ["backup-codes"],
+        "prompt": "How should you handle backup codes for an account with 2FA?",
+        "options": [
+          { "id": "a", "text": "Post them in a shared team channel so you can find them later" },
+          { "id": "b", "text": "Store them securely offline or in a password manager, treating them like passwords" },
+          { "id": "c", "text": "Share them with a colleague in case you are unavailable" },
+          { "id": "d", "text": "Delete them immediately because you will never need them" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Backup codes bypass the normal second factor for account recovery. Treat them as sensitive secrets and keep them somewhere safe that is not publicly accessible."
+      }
+    ]
+  },
+  {
+    "id": "quiz-social-engineering",
+    "moduleId": "social-engineering",
+    "title": "Social Engineering Quiz",
+    "description": "Five questions on pretexting, vishing, tailgating and verification habits.",
+    "timeLimitSeconds": 420,
+    "questionCount": 5,
+    "passingScorePercentage": 70,
+    "questions": [
+      {
+        "id": "social-q1",
+        "difficulty": "easy",
+        "tags": ["definition"],
+        "prompt": "What is social engineering?",
+        "options": [
+          { "id": "a", "text": "Manipulating people into revealing information or taking unsafe actions" },
+          { "id": "b", "text": "Writing secure application code" },
+          { "id": "c", "text": "Installing physical network cabling" },
+          { "id": "d", "text": "Encrypting a hard drive" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Social engineering targets people rather than technology. Attackers exploit trust, authority, urgency and curiosity to bypass security controls."
+      },
+      {
+        "id": "social-q2",
+        "difficulty": "medium",
+        "tags": ["pretexting"],
+        "prompt": "What is pretexting?",
+        "options": [
+          { "id": "a", "text": "Creating a fabricated scenario or story to obtain information" },
+          { "id": "b", "text": "Testing a firewall with fake packets" },
+          { "id": "c", "text": "Sending bulk spam email only" },
+          { "id": "d", "text": "Encrypting email attachments" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Pretexting gives the attacker a believable role and reason for their request, such as a new employee, auditor or delivery driver, to lower the target's guard."
+      },
+      {
+        "id": "social-q3",
+        "difficulty": "easy",
+        "tags": ["tailgating"],
+        "prompt": "What is tailgating in a physical security context?",
+        "options": [
+          { "id": "a", "text": "Following an authorised person into a restricted area without separate authentication" },
+          { "id": "b", "text": "Driving too close to another vehicle" },
+          { "id": "c", "text": "Sending a malicious email attachment" },
+          { "id": "d", "text": "Trying many passwords against an account" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Tailgating exploits politeness. An attacker follows an employee through an access-controlled door. Everyone should badge in individually and challenge unknown visitors politely."
+      },
+      {
+        "id": "social-q4",
+        "difficulty": "medium",
+        "tags": ["authority", "urgency"],
+        "prompt": "A caller claims to be the CEO and demands an urgent wire transfer, insisting you keep it confidential. What should you do?",
+        "options": [
+          { "id": "a", "text": "Comply immediately because the CEO is senior" },
+          { "id": "b", "text": "Verify the request through a known internal channel before acting; urgency and secrecy are red flags" },
+          { "id": "c", "text": "Email your account password to confirm your identity" },
+          { "id": "d", "text": "Ignore every future call from the CEO" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Authority and urgency are classic manipulation levers. Verify using a contact method you already trust, such as the internal directory, rather than one supplied by the caller."
+      },
+      {
+        "id": "social-q5",
+        "difficulty": "easy",
+        "tags": ["vishing"],
+        "prompt": "What is vishing?",
+        "options": [
+          { "id": "a", "text": "Voice or phone-based social engineering" },
+          { "id": "b", "text": "Phishing inside a video game" },
+          { "id": "c", "text": "A virus hidden in a PDF file" },
+          { "id": "d", "text": "An attack based only on visual design" }
+        ],
+        "correctOptionId": "a",
+        "explanation": "Vishing uses phone calls or voice messages to impersonate a trusted party and extract information or persuade the victim to act."
+      },
+      {
+        "id": "social-q6",
+        "difficulty": "easy",
+        "tags": ["verification"],
+        "prompt": "A colleague you recognise asks for your password so they can finish a deadline. What should you do?",
+        "options": [
+          { "id": "a", "text": "Share it because they are a trusted colleague" },
+          { "id": "b", "text": "Refuse and offer another way to help; verify unusual requests and never share passwords" },
+          { "id": "c", "text": "Write it on paper and leave it at their desk" },
+          { "id": "d", "text": "Share it only if your manager approves" }
+        ],
+        "correctOptionId": "b",
+        "explanation": "Passwords must never be shared, even with colleagues. Legitimate work can be delegated through proper access controls. Verify unusual requests through a separate channel."
+      }
+    ]
+  }
+]

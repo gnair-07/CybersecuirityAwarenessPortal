@@ -1,0 +1,29 @@
+{
+  "name": "cyber-awareness-assessment-backend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assessment engine and backend API for the Cybersecurity Awareness Learning Portal",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/scripts/seed.js",
+    "test": "node --test --test-concurrency=1 tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "cybersecurity",
+    "quiz",
+    "express",
+    "assessment"
+  ],
+  "author": "Gokul K Rajesh (4AL25CS040)",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
