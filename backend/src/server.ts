@@ -1,12 +1,21 @@
 import cors from 'cors';
 import dotenv from 'dotenv';
 import express, { NextFunction, Request, Response } from 'express';
+import { createRequire } from 'module';
 import { initializeDatabase } from './db/database';
 import authRoutes from './routes/auth.routes';
 import modulesRoutes from './routes/modules.routes';
-import quizzesRoutes from './routes/quizzes.routes';
 import simulatorRoutes from './routes/simulator.routes';
 import progressRoutes from './routes/progress.routes';
+
+type BootstrapFn = () => void;
+
+const nodeRequire = createRequire(__filename);
+// Gokul's quiz backend (merged JS module from feat/quiz-backend-api)
+const { bootstrapStorage: bootstrapQuizStorage } = nodeRequire('./storage/bootstrap') as {
+  bootstrapStorage: BootstrapFn;
+};
+const quizRoutesJs = nodeRequire('./routes/quizRoutes') as express.Router;
 
 dotenv.config();
 
@@ -32,7 +41,7 @@ app.get('/api/health', (_req: Request, res: Response) => {
 
 app.use('/api/auth', authRoutes);
 app.use('/api/modules', modulesRoutes);
-app.use('/api/quizzes', quizzesRoutes);
+app.use('/api/quizzes', quizRoutesJs);
 app.use('/api/simulator', simulatorRoutes);
 app.use('/api/progress', progressRoutes);
 
@@ -48,6 +57,7 @@ app.use((err: Error, _req: Request, res: Response, _next: NextFunction) => {
 });
 
 initializeDatabase();
+bootstrapQuizStorage();
 
 app.listen(PORT, () => {
   console.log(`API server listening on http://localhost:${PORT}`);

@@ -1,5 +1,5 @@
 import { API_BASE_URL } from '../config';
-import type { ApiEnvelope, ApiErrorBody } from '../types';
+import type { ApiEnvelope, ApiErrorBody } from '../types/quiz';
 
 export class ApiRequestError extends Error {
   readonly status: number;

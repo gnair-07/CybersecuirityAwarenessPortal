@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowUpRight, Clock3 } from 'lucide-react';
 import { Badge } from './Badge';
-import type { AttemptSummary } from '../types';
+import type { AttemptSummary } from '../types/quiz';
 import { formatDateTime, formatDuration } from '../lib/format';
 
 function statusMeta(attempt: AttemptSummary) {

@@ -4,7 +4,7 @@ import { Badge } from './Badge';
 import { Card } from './Card';
 import { ModuleIcon } from './ModuleIcon';
 import { ProgressBar } from './ProgressBar';
-import type { LearningModule, ModuleProgress } from '../types';
+import type { LearningModule, ModuleProgress } from '../types/quiz';
 import { getAccent } from '../lib/theme';
 import { cn, percentageLabel, secondsToMinutesLabel } from '../lib/format';
 

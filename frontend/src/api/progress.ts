@@ -1,5 +1,5 @@
 import { request } from './client';
-import type { ProgressOverview, QuizResult, UserProgress } from '../types';
+import type { ProgressOverview, QuizResult, UserProgress } from '../types/quiz';
 
 export function getProgressOverview(
   userId?: string,

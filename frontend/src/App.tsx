@@ -7,6 +7,8 @@ import DashboardPage from './pages/Dashboard/DashboardPage';
 import ModulesPage from './pages/Modules/ModulesPage';
 import SimulatorPage from './pages/Simulator/SimulatorPage';
 import QuizzesPage from './pages/Quizzes/QuizzesPage';
+import { QuizPage } from './pages/QuizPage';
+import { ResultsPage } from './pages/ResultsPage';
 import AdminPage from './pages/Admin/AdminPage';
 
 export default function App() {
@@ -27,6 +29,8 @@ export default function App() {
         <Route path="/modules" element={<ModulesPage />} />
         <Route path="/simulator" element={<SimulatorPage />} />
         <Route path="/quizzes" element={<QuizzesPage />} />
+        <Route path="/quiz/:quizId" element={<QuizPage />} />
+        <Route path="/results/:attemptId" element={<ResultsPage />} />
         <Route
           path="/admin"
           element={

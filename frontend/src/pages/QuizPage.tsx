@@ -14,7 +14,7 @@ import { startQuiz, submitQuiz } from '../api/quizzes';
 import { TEMP_USER_ID } from '../config';
 import { useCountdown } from '../hooks/useCountdown';
 import { clearSavedAnswers, loadSavedAnswers, saveAnswers } from '../lib/storage';
-import type { QuizSession } from '../types';
+import type { QuizSession } from '../types/quiz';
 import { Badge } from '../components/Badge';
 import { Button } from '../components/Button';
 import { Card } from '../components/Card';

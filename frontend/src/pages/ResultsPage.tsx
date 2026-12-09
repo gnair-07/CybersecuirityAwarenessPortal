@@ -22,7 +22,7 @@ import { PageHeader } from '../components/PageHeader';
 import { QuestionReview } from '../components/QuestionReview';
 import { ScoreRing } from '../components/ScoreRing';
 import { FullPageLoader } from '../components/Spinner';
-import type { QuizResult } from '../types';
+import type { QuizResult } from '../types/quiz';
 import { cn, formatDateTime, formatDuration } from '../lib/format';
 
 type ReviewFilter = 'all' | 'incorrect' | 'unanswered';

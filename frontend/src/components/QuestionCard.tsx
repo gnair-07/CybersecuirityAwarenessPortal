@@ -1,5 +1,5 @@
 import { Badge } from './Badge';
-import type { PublicQuestion } from '../types';
+import type { PublicQuestion } from '../types/quiz';
 import { cn } from '../lib/format';
 
 const optionLetters = ['A', 'B', 'C', 'D', 'E', 'F'];

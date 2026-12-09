@@ -1,5 +1,5 @@
 import { request } from './client';
-import type { QuizPreview, QuizResult, QuizSession, QuizSummary } from '../types';
+import type { QuizPreview, QuizResult, QuizSession, QuizSummary } from '../types/quiz';
 
 export function getQuizzes(signal?: AbortSignal): Promise<QuizSummary[]> {
   return request<QuizSummary[]>('/quizzes', { signal });

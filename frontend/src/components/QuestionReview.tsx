@@ -1,6 +1,6 @@
 import { CheckCircle2, HelpCircle, Lightbulb, XCircle } from 'lucide-react';
 import { Badge } from './Badge';
-import type { GradedQuestion } from '../types';
+import type { GradedQuestion } from '../types/quiz';
 import { cn } from '../lib/format';
 
 const optionLetters = ['A', 'B', 'C', 'D', 'E', 'F'];

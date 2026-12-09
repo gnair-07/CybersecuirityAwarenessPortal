@@ -1,5 +1,5 @@
 import { request } from './client';
-import type { LearningModule, QuizSummary } from '../types';
+import type { LearningModule, QuizSummary } from '../types/quiz';
 
 export function getModules(signal?: AbortSignal): Promise<LearningModule[]> {
   return request<LearningModule[]>('/modules', { signal });
