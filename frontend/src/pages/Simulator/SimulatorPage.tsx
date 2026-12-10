@@ -1,14 +1,67 @@
-import { ShieldAlert } from 'lucide-react';
-import PagePlaceholder from '../../components/PagePlaceholder';
+import { useState } from 'react';
+import PhishingSimulator from './PhishingSimulator';
+import PasswordSimulator from './PasswordSimulator';
+import SocialEngineering from './SocialEngineering';
 
 export default function SimulatorPage() {
+
+  const [tab, setTab] = useState('phishing');
+
   return (
-    <PagePlaceholder
-      title="Threat Simulator"
-      description="Practice identifying phishing emails and social-engineering attempts in a safe, guided environment with immediate feedback."
-      branch="feat/threat-simulator"
-      icon={<ShieldAlert className="h-6 w-6" />}
-      accentClassName="bg-red-100 text-threat"
-    />
+    <div className="p-6">
+
+      <h1 className="text-3xl font-bold">
+        Threat Simulator
+      </h1>
+
+      <p className="mb-6 text-gray-500">
+        Practice identifying cybersecurity threats
+        in a safe environment.
+      </p>
+
+      <div className="mb-6 flex flex-wrap gap-3">
+
+        <button
+          className={`rounded-lg p-3 text-white ${
+            tab === 'phishing'
+              ? 'bg-blue-800'
+              : 'bg-blue-600'
+          }`}
+          onClick={() => setTab('phishing')}
+        >
+          Phishing Simulator
+        </button>
+
+        <button
+          className={`rounded-lg p-3 text-white ${
+            tab === 'password'
+              ? 'bg-blue-800'
+              : 'bg-blue-600'
+          }`}
+          onClick={() => setTab('password')}
+        >
+          Password Simulator
+        </button>
+
+        <button
+          className={`rounded-lg p-3 text-white ${
+            tab === 'social'
+              ? 'bg-blue-800'
+              : 'bg-blue-600'
+          }`}
+          onClick={() => setTab('social')}
+        >
+          Social Engineering
+        </button>
+
+      </div>
+
+      {tab === 'phishing' && <PhishingSimulator />}
+
+      {tab === 'password' && <PasswordSimulator />}
+
+      {tab === 'social' && <SocialEngineering />}
+
+    </div>
   );
 }
