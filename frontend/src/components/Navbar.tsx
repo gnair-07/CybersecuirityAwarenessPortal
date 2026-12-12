@@ -8,6 +8,7 @@ import {
   Menu,
   Shield,
   ShieldAlert,
+  Trophy,
   X,
 } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
@@ -38,6 +39,7 @@ export default function Navbar() {
     { to: '/modules', label: 'Learning Modules', icon: BookOpen },
     { to: '/simulator', label: 'Threat Simulator', icon: ShieldAlert },
     { to: '/quizzes', label: 'Quizzes', icon: GraduationCap },
+    { to: '/gamification', label: 'Gamification', icon: Trophy },
   ];
 
   const isAdmin = user?.role === 'admin';
