@@ -1,0 +1,163 @@
+[
+  {
+    "id": "phishing",
+    "title": "Phishing & Email Security",
+    "tagline": "Spot deceptive messages before they hook you.",
+    "description": "Learn how attackers impersonate trusted people and brands, and build a repeatable routine for checking suspicious emails, links and attachments.",
+    "category": "Threat Awareness",
+    "difficulty": "Beginner",
+    "estimatedMinutes": 8,
+    "icon": "MailWarning",
+    "accent": "cyan",
+    "learningObjectives": [
+      "Identify the common red flags in a phishing email",
+      "Explain the difference between phishing, spear phishing and smishing",
+      "Respond safely to a suspected phishing attempt"
+    ],
+    "keyPoints": [
+      "Check the sender address, not just the display name",
+      "Hover over links and read the real destination before clicking",
+      "No legitimate organisation asks for your password by email",
+      "Report suspicious messages instead of simply deleting them"
+    ],
+    "quizId": "quiz-phishing"
+  },
+  {
+    "id": "password-security",
+    "title": "Password Security",
+    "tagline": "Build credentials that resist guessing and reuse attacks.",
+    "description": "Understand how passwords are attacked in practice, why reuse is dangerous, and how a password manager and strong passphrases make good hygiene effortless.",
+    "category": "Identity Protection",
+    "difficulty": "Beginner",
+    "estimatedMinutes": 7,
+    "icon": "KeyRound",
+    "accent": "violet",
+    "learningObjectives": [
+      "Choose passwords that resist brute-force and guessing attacks",
+      "Explain why password reuse amplifies the impact of a breach",
+      "Use a password manager safely"
+    ],
+    "keyPoints": [
+      "Length and uniqueness matter more than clever character substitutions",
+      "Never reuse a password across work and personal accounts",
+      "A password manager removes the need to memorise every password",
+      "Do not store passwords in spreadsheets, notes or chats"
+    ],
+    "quizId": "quiz-password-security"
+  },
+  {
+    "id": "malware",
+    "title": "Malware & Threats",
+    "tagline": "Know the enemy: viruses, trojans, worms and spyware.",
+    "description": "Explore the main families of malicious software, the ways they spread, and the everyday habits that keep them off your devices.",
+    "category": "Endpoint Security",
+    "difficulty": "Beginner",
+    "estimatedMinutes": 8,
+    "icon": "Bug",
+    "accent": "amber",
+    "learningObjectives": [
+      "Distinguish between common malware families",
+      "Recognise high-risk download and attachment scenarios",
+      "Apply baseline protection against malware infection"
+    ],
+    "keyPoints": [
+      "Trojans pretend to be useful software",
+      "Worms spread by themselves across networks",
+      "Pirated software and cracked installers are common infection routes",
+      "Keep the operating system and applications patched"
+    ],
+    "quizId": "quiz-malware"
+  },
+  {
+    "id": "ransomware",
+    "title": "Ransomware Resilience",
+    "tagline": "Prepare, respond and recover without paying criminals.",
+    "description": "Learn how ransomware operations work, why reliable backups matter, and the first actions to take when a device starts encrypting files.",
+    "category": "Incident Response",
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 9,
+    "icon": "Lock",
+    "accent": "rose",
+    "learningObjectives": [
+      "Explain how ransomware gains access and spreads",
+      "Design a backup strategy that supports recovery",
+      "Take the correct first steps during a ransomware incident"
+    ],
+    "keyPoints": [
+      "Maintain offline or immutable backups and test restores",
+      "Isolate infected systems from the network immediately",
+      "Paying does not guarantee that files will be restored",
+      "Phishing and exposed remote access are common entry points"
+    ],
+    "quizId": "quiz-ransomware"
+  },
+  {
+    "id": "safe-browsing",
+    "title": "Safe Browsing & Web Security",
+    "tagline": "Navigate the web without falling for lookalike sites.",
+    "description": "Interpret browser security warnings correctly, recognise typosquatting and malicious pop-ups, and adopt safer habits on public networks.",
+    "category": "Web Safety",
+    "difficulty": "Beginner",
+    "estimatedMinutes": 7,
+    "icon": "Globe",
+    "accent": "emerald",
+    "learningObjectives": [
+      "Interpret HTTPS and browser certificate warnings correctly",
+      "Recognise lookalike domains and malicious pop-ups",
+      "Reduce risk when browsing on public networks"
+    ],
+    "keyPoints": [
+      "HTTPS encrypts traffic but does not prove a site is trustworthy",
+      "Never bypass a certificate warning on a login page",
+      "Fake support pop-ups should be closed, not called",
+      "Keep browsers and extensions updated and minimal"
+    ],
+    "quizId": "quiz-safe-browsing"
+  },
+  {
+    "id": "two-factor-authentication",
+    "title": "Two-Factor Authentication",
+    "tagline": "Add a second lock that attackers cannot guess.",
+    "description": "Compare authentication factors, choose stronger second factors, and recognise attacks that target one-time codes and push notifications.",
+    "category": "Identity Protection",
+    "difficulty": "Beginner",
+    "estimatedMinutes": 7,
+    "icon": "ShieldCheck",
+    "accent": "sky",
+    "learningObjectives": [
+      "Explain what makes a strong second authentication factor",
+      "Compare SMS, authenticator apps and security keys",
+      "Respond to MFA fatigue and code-sharing attempts"
+    ],
+    "keyPoints": [
+      "Something you have plus something you know is stronger than a password alone",
+      "Security keys and passkeys resist phishing better than SMS codes",
+      "Never share a one-time code with anyone",
+      "Store backup codes somewhere offline and secure"
+    ],
+    "quizId": "quiz-two-factor-authentication"
+  },
+  {
+    "id": "social-engineering",
+    "title": "Social Engineering",
+    "tagline": "Defend against manipulation, not just malicious code.",
+    "description": "Study the psychological tactics attackers use to bypass technology, from urgent fake requests to tailgating into restricted areas.",
+    "category": "Human Factors",
+    "difficulty": "Intermediate",
+    "estimatedMinutes": 8,
+    "icon": "Users",
+    "accent": "orange",
+    "learningObjectives": [
+      "Recognise authority, urgency and trust as manipulation levers",
+      "Identify pretexting, vishing and tailgating",
+      "Verify unusual requests through an independent channel"
+    ],
+    "keyPoints": [
+      "Urgency is a pressure tactic, not proof of legitimacy",
+      "Verify identity using a channel you chose, not one supplied by the caller",
+      "Do not let unverified visitors follow you into secure areas",
+      "A friendly tone does not make a request safe"
+    ],
+    "quizId": "quiz-social-engineering"
+  }
+]
