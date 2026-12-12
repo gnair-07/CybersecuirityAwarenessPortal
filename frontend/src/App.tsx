@@ -9,7 +9,8 @@ import SimulatorPage from './pages/Simulator/SimulatorPage';
 import QuizzesPage from './pages/Quizzes/QuizzesPage';
 import { QuizPage } from './pages/QuizPage';
 import { ResultsPage } from './pages/ResultsPage';
-import AdminPage from './pages/Admin/AdminPage';
+import Admin from './pages/Admin/admin';
+import Gamification from './pages/Gamification/gamification';
 
 export default function App() {
   return (
@@ -29,13 +30,14 @@ export default function App() {
         <Route path="/modules" element={<ModulesPage />} />
         <Route path="/simulator" element={<SimulatorPage />} />
         <Route path="/quizzes" element={<QuizzesPage />} />
+        <Route path="/gamification" element={<Gamification />} />
         <Route path="/quiz/:quizId" element={<QuizPage />} />
         <Route path="/results/:attemptId" element={<ResultsPage />} />
         <Route
           path="/admin"
           element={
             <ProtectedRoute allowedRoles={['admin']}>
-              <AdminPage />
+              <Admin />
             </ProtectedRoute>
           }
         />
